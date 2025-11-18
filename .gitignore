@@ -1,0 +1,6 @@
+# File konfigurasi rahasia
+.env
+*.txt
+
+# Folder node_modules
+node_modules
