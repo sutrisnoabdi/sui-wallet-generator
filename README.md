@@ -37,6 +37,7 @@ Skrip akan berjalan di server dan output akan ditampilkan di terminal.
 
 ```bash
 node generate-interactive.js
+```
 
 ### Metode 2: Jalankan di Windows
 
@@ -44,3 +45,4 @@ Skrip akan berjalan di server dan output akan ditampilkan di terminal (cmd) wind
 
 ```bash
 ssh NAMA_SERVER_UBUNTU@IP_SERVER_UBUNTU "node ~/faucetsui/generate-interactive.js" > "C:\Users\My Documents\wallet-credentials.txt"
+```
