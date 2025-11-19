@@ -31,7 +31,7 @@ Ikuti langkah-langkah berikut untuk menginstal proyek ini di lingkungan lokal An
 
 ## 💻 Cara Penggunaan
 
-### Metode 1: Jalankan di Ubuntu
+### Jalankan di Ubuntu
 
 Skrip akan berjalan di server dan output akan ditampilkan di terminal.
 
@@ -39,10 +39,14 @@ Skrip akan berjalan di server dan output akan ditampilkan di terminal.
 node generate-interactive.js
 ```
 
-### Metode 2: Jalankan di Windows
+### Jalankan di Windows
 
 Skrip akan berjalan di server dan output akan ditampilkan di terminal (cmd) windows.
 
 ```bash
 ssh NAMA_SERVER_UBUNTU@IP_SERVER_UBUNTU "node ~/faucetsui/generate-interactive.js" > "C:\Users\My Documents\wallet-credentials.txt"
+```
+### Output
+```bash
+Cek C:\Users\My Documents\Wallet-credentials.txt (sesuaikan drive anda pada ssh)
 ```
